@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        form { margin-bottom: 20px; border: 1px solid #ddd; padding: 15px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        .Done { text-decoration: line-through; color: gray; }
+        /* Add these to your <style> tag in index.html */
+.Done { 
+    text-decoration: line-through; 
+    color: #888; 
+    background-color: #f9f9f9; 
+}
+
+button {
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+    </style>
+</head>
+<body>
+    <h1>Task Manager</h1>
+    
+    <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title" required>
+        <input type="text" id="desc" placeholder="Description">
+        <button type="submit">Add Task</button>
+    </form>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Title</th>
+                <th>Description</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="taskTableBody"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
